@@ -1,8 +1,8 @@
 {
-  "version": "2.0.6",
+  "version": "2.0.7",
   "api": "https://panel.alfachat.cloud",
-  "download": "https://github.com/workzapcrm-creator/atts/releases/download/v2.0.6/Central-Local-Online-Setup-2.0.6.exe",
-  "sha256": "63d5f7d67c9bf982a829f15b01c95247f523348a21077b7eb821a9b259cb2fa3",
-  "bytes": 145880559,
+  "download": "https://github.com/workzapcrm-creator/atts/releases/download/v2.0.7/Central-Local-Online-Setup-2.0.7.exe",
+  "sha256": "8f47bc0071cb4ed06d9054675d43bbff0557b8c8809897bd5af5d42c17c3bb84",
+  "bytes": 145883037,
   "updater": "central-launcher"
 }
