@@ -1,6 +1,8 @@
 {
-  "version": "2.0.1",
+  "version": "2.0.2",
   "api": "https://panel.alfachat.cloud",
-  "download": "https://github.com/workzapcrm-creator/atts/releases/download/v2.0.1/IA-ULTIMATE-2.0.1-win-x64.exe",
-  "sha256": "f838d8a7685537e31a2f0aa3b7d37e2470ab2ae56b08cf98001e76271802facc"
+  "download": "https://github.com/workzapcrm-creator/atts/releases/download/v2.0.2/Central-Local-Online-Setup-2.0.2.exe",
+  "sha256": "c2b1c06a37f4a236588dfcf8e95e21669196a058764ee408a994fdc021f85703",
+  "bytes": 145877330,
+  "updater": "central-launcher"
 }

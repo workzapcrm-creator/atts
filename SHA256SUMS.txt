@@ -1,3 +1,2 @@
-f838d8a7685537e31a2f0aa3b7d37e2470ab2ae56b08cf98001e76271802facc  IA-ULTIMATE-2.0.1-win-x64.exe
-9ddb8e1effcf910231eaf884d02ad749526bd9d0a41f40c8dda7f61686f53c02  IA-ULTIMATE-2.0.1-win-x64.exe.blockmap
-1eae6f0a80c01bc2dd2b02420af74ed865eee40b074fb272d5839413d1f841b3  latest.yml
+c2b1c06a37f4a236588dfcf8e95e21669196a058764ee408a994fdc021f85703  Central-Local-Online-Setup-2.0.2.exe
+cd08fbf839b4837356f8ba27a18a47047dbf1eae68d1696ab1bdcde1dce055c3  release.json

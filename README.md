@@ -9,7 +9,9 @@ Baixe o instalador em [Releases](https://github.com/workzapcrm-creator/atts/rele
 Após instalar, entre com sua conta cadastrada pelo administrador no painel.
 
 O cliente consulta este repositório para encontrar novas versões e valida o hash do instalador.
-Os arquivos `latest.yml` e `.exe.blockmap` fazem parte do feed de atualização.
-Use uma versão maior e publique os três artefatos juntos a cada atualização.
+O iniciador verifica novas versões ao abrir o aplicativo, baixa o instalador e valida seu SHA-256.
+Ao fechar o aplicativo, oferece instalar a atualização baixada.
+O manifesto `release.json`, o instalador e `SHA256SUMS.txt` são publicados juntos.
+O executável e o arquivo ASAR originais são preservados integralmente.
 
 Este repositório não contém senhas, tokens administrativos, cookies ou contas autenticadas.
