@@ -1,2 +1,2 @@
-ffc2fc9617e8bcbcc8c2c20a87e523e791cb6ff0d8c28baccb7a9fafbd770f77  Central-Local-Online-Setup-2.0.9.exe
-57a5bdae0b8c21bb2e220533a2d112e5ff8e5b43f4243e4efcd977030c074fb2  release.json
+d92ac688fc2a91bd67bbdd59836f3ffb812709df6c89124cad954c319f9ce426  Central-Local-Online-Setup-2.0.10.exe
+792a5c90b2d3e7e50becec7ae6bb03694531c3d82b6b30c2897f7bd8d0f4be96  release.json
