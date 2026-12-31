@@ -8,13 +8,11 @@ Atualizações do aplicativo Windows conectado a https://panel.alfachat.cloud.
 Baixe o instalador em [Releases](https://github.com/workzapcrm-creator/atts/releases/latest).
 Após instalar, entre com sua conta cadastrada pelo administrador no painel.
 
-O cliente consulta este repositório para encontrar novas versões e valida o hash do instalador.
-O iniciador verifica novas versões ao abrir o aplicativo, baixa o instalador e valida seu SHA-256.
-O aviso aparece quando o download fica pronto e permite agendar a instalação para depois de fechar as janelas.
-O iniciador verifica o resultado e a versão instalada, mostra a conclusão e reabre o aplicativo.
-Para consultar manualmente, use Menu Iniciar > Central Local Online > Verificar atualizações.
-O botão interno de atualização do cliente original ainda não participa dessa integração.
-O manifesto `release.json`, o instalador e `SHA256SUMS.txt` são publicados juntos.
+O aplicativo consulta este repositório pela própria tela Configurações → Atualizações: baixa o
+instalador da última release, confere o hash e instala ao reiniciar ou automaticamente, conforme a
+política do painel. Cada release publica `latest.yml`, um `central-<versão>.yml` por versão
+instalada e o instalador. O Menu Iniciar mantém `Central Local Online > Verificar atualizações`
+como consulta manual pelo iniciador, que usa `release.json` e valida o SHA-256 do instalador.
 O executável e o arquivo ASAR originais são preservados integralmente.
 
 Este repositório não contém senhas, tokens administrativos, cookies ou contas autenticadas.
